@@ -3608,5 +3608,13 @@
    "quan"
   ],
   "moi": true
+ },
+ "cau_rong": {
+  "ten": "Cầu Rồng",
+  "tu_khoa": [
+   "cầu rồng",
+   "cầu rồng đà nẵng"
+  ],
+  "moi": true
  }
 }
